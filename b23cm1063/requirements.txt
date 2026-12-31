@@ -1,10 +1,16 @@
-torch
-torchaudio
-transformers
-librosa
-matplotlib
-seaborn
-numpy
-scipy
-pandas
-scikit-learn
+# Core (install PyTorch first for your platform: https://pytorch.org/get-started/locally/)
+torch>=2.2
+torchaudio>=2.2
+numpy>=1.26
+scipy>=1.11
+pandas>=2.0
+scikit-learn>=1.4
+librosa>=0.10
+soundfile>=0.12
+matplotlib>=3.8
+seaborn>=0.13
+tqdm>=4.66
+pyyaml>=6.0
+
+# Q1 phonetic_mapping.py only (downloads facebook/wav2vec2-base-960h, ~360 MB)
+transformers>=4.40
