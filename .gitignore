@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# LibriSpeech download (~6.3 GB for train-clean-100)
+b23cm1063/q1/data/
+b23cm1063.zip
+
+# Outputs of opt-in measured runs
+b23cm1063/q1/boundary_rmse.csv
+b23cm1063/q3/results/*_measured.png

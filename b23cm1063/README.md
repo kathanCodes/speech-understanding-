@@ -23,7 +23,7 @@ This repository contains the complete implementation for the Audio Processing an
      ┃ ┃ ┗ 📜 config.yaml            # Hyperparameters and architecture configs
      ┃ ┣ 📜 train.py                 # Dual-branch GRU training with Orthogonality Loss
      ┃ ┣ 📜 eval.py                  # Evaluation script (EER and ROC calculation)
-     ┃ ┣ 📜 review.pdf               # Critical paper review & proposed GRL improvement
+     ┃ ┣ 📜 review.pdf               # Critical paper review & proposed GRL improvement (not included in this repository)
      ┃ ┣ 📜 q2_readme.md             # Specific instructions for Q2 reproduction
      ┃ ┗ 📂 results/                 # Training logs, checkpoints (.pth), t-SNE, and EER plots
      ┗ 📂 q3/                        # Q3: Ethical Auditing & Privacy
@@ -45,7 +45,10 @@ This repository contains the complete implementation for the Audio Processing an
 Install the required dependencies:
 ```bash
 pip install -r requirements.txt
+```
 
+**2. Run** (from this `b23cm1063/` folder):
+```bash
 python q1/mfcc_manual.py
 python q1/leakage_snr.py
 python q1/voiced_unvoiced.py
@@ -56,3 +59,6 @@ python q3/audit.py
 python q3/pp_demo.py
 python q3/train_fair.py
 python q3/evaluation_scripts/fad_proxy.py
+```
+
+See the top-level `SETUP.md` for options, environment variables and troubleshooting, and `docs/REPORT.md` for the review of methods and results.

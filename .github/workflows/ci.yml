@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: |
+            b23cm1063/requirements.txt
+            requirements-dev.txt
+      - name: Install (CPU PyTorch)
+        run: |
+          python -m pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r requirements-dev.txt
+      - name: Lint
+        run: |
+          ruff check .
+          ruff format --check .
+      - name: Tests
+        run: python -m pytest
+      - name: Script smoke test (Q1 leakage, Q3 FAD on the example audio)
+        working-directory: b23cm1063
+        run: |
+          python q1/leakage_snr.py
+          python q3/evaluation_scripts/fad_proxy.py --examples
+          git checkout -- q1 q3   # keep submitted outputs untouched

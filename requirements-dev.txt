@@ -1,0 +1,3 @@
+-r b23cm1063/requirements.txt
+pytest>=8
+ruff>=0.6
