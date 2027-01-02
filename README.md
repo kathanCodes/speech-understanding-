@@ -117,7 +117,7 @@ Not deployed. These are offline experiment scripts, not a service. Training need
 ## Documentation
 
 - [SETUP.md](SETUP.md): how to run each part
-- [docs/REPORT.md](docs/REPORT.md): features, issues and resolutions, industry expectations, testing, limitations
+- [docs/REPORT.md](docs/REPORT.md) ([PDF](docs/REPORT.pdf)): features, issues and resolutions, industry expectations, testing, limitations
 - Submission: [b23cm1063/README.md](b23cm1063/README.md), [Q2 README](b23cm1063/q2/q2_readme.md), [q1_report.pdf](b23cm1063/q1/q1_report.pdf), [q3_report.pdf](b23cm1063/q3/q3_report.pdf)
 
 ## Licence and data
